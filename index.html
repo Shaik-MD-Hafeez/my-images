@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelPerfect Portraits - Portfolio</title>
+    <!-- Link our CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Load a clean font from Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- 1. Header & Navigation -->
+    <header class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Hafeez Website</a>
+            <nav>
+                <ul>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact" class="cta-button">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <h1>My photos with different poses and locations</h1>
+                <p>Professional photography for weddings, portraits, and events.</p>
+                <a href="#gallery" class="cta-button">See My Work</a>
+            </div>
+        </section>
+
+        <!-- 3. Interactive Gallery Section -->
+        <section id="gallery" class="gallery">
+            <div class="container">
+                <h2>Gallery</h2>
+                <div class="gallery-grid">
+                    <!-- CHANGED: Updated with your photos -->
+                    <img src="IMG-20251020-WA0160.jpg" alt="Man sitting at a table at night" class="gallery-item">
+                    <img src="IMG-20251109-WA0005.jpg" alt="Man standing in front of a waterfall" class="gallery-item">
+                    <img src="IMG-20251109-WA0006.jpg" alt="Man posing outdoors with sunglasses" class="gallery-item">
+                    <img src="IMG-20251109-WA0007.jpg" alt="Man sitting in a chair at night" class="gallery-item">
+                    <img src="IMG-20251109-WA0009.jpg" alt="Man walking in a sunny field" class="gallery-item">
+                    <img src="IMG-20251109-WA0010.jpg" alt="Man standing on a rocky hill" class="gallery-item">
+                    <img src="IMG-20251109-WA0011.jpg" alt="Man standing in a hallway" class="gallery-item">
+                    <img src="IMG-20251109-WA0012.jpg" alt="Man in a sweater posing on rocks" class="gallery-item">
+                    <!-- CHANGED: Repeated the first image to fill the 9th spot -->
+                    <img src="IMG-20251020-WA0160.jpg" alt="Man sitting at a table at night" class="gallery-item">
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Services Section -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Services</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <h3>Weddings</h3>
+                        <p>Full-day coverage to capture your special day from start to finish.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Portraits</h3>
+                        <p>Family, individual, or professional headshots in-studio or on-location.</p>
+                    </div>
+                    <div class="service-card">
+                        <h3>Events</h3>
+                        <p>Corporate events, parties, and special occasions.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. About Section -->
+        <section id="about" class="about">
+            <div class="container">
+                <!-- CHANGED: Updated with your profile photo -->
+                <img src="IMG-20251109-WA0008.jpg" alt="Portrait of the photographer" class="about-image">
+                <div class="about-content">
+                    <h2>About Me</h2>
+                    <p>My name is Shaik Hafeez. I am currently a fourth-year B.Tech student.
+
+I am specializing in Computer Science and Engineering, focusing on Artificial Intelligence and Machine Learning (AI & ML). above are some images of me.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Contact Section -->
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Get In Touch</h2>
+                <p>Have a question or want to book a session? Send me an email!</p>
+                <!-- This is a simple link that opens the user's default email app. -->
+                <a href="mailto:hello@pixelperfect.com" class="cta-button">hello@pixelperfect.com</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 7. Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 PixelPerfect Portraits. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- 8. The Interactive Modal (Hidden by default) -->
+    <div id="image-modal" class="modal">
+        <span class="modal-close">&times;</span>
+        <img class="modal-content" id="modal-image">
+    </div>
+
+    <!-- Link our JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+</html>
